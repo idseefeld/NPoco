@@ -2,8 +2,8 @@
 
 	<PropertyGroup>
 		<Description>NPoco Tests</Description>
-		<VersionPrefix>6.4.0</VersionPrefix>
-		<TargetFrameworks>net10.0</TargetFrameworks>
+		<VersionPrefix>6.5.0</VersionPrefix>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 		<AssemblyName>NPoco.Tests</AssemblyName>
 		<OutputType>Library</OutputType>
 		<PackageId>NPoco.Tests</PackageId>
@@ -22,8 +22,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.11" />
 		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.9.0" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+		<PackageReference Include="Npgsql" Version="10.0.3" />
 		<PackageReference Include="NUnit" Version="3.12.0" />
 		<PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.11" />
 		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.11" />
